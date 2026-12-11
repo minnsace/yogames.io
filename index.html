@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YoGames.io — Instant .io Games & Quick Arcade Hits</title>
+<meta name="description" content="YoGames.io — the two-minute arcade. Instant-play .io games and quick arcade hits that load in seconds on your phone. No downloads, no waiting.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<!-- defer: downloads in parallel with parsing, runs after the DOM is built.
+     app.js only acts on DOMContentLoaded, so this is safe. -->
+<script src="app.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="index.html" data-brand-name>YoGames.io</a>
+    <div class="search-box">
+      <input type="search" id="search-input" placeholder="Search games…" aria-label="Search games">
+    </div>
+    <nav class="main-nav" data-category-nav></nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <h1 data-brand-name>YoGames.io</h1>
+    <p class="tagline" data-brand-tagline>Two minutes. One more game.</p>
+    <a class="hero-cta" href="#featured" data-hero-cta>Play the featured drops</a>
+  </div>
+</section>
+
+<main class="wrap">
+
+  <p class="empty-state hidden" data-catalog-error>⚠ The game catalog failed to load. Please refresh.</p>
+
+  <!-- Search results (replaces browse sections while searching) -->
+  <section class="section hidden" id="search-results">
+    <div class="section-head"><h2 id="search-title">Results</h2></div>
+    <div class="game-grid" id="search-grid"></div>
+  </section>
+
+  <!-- AD SLOT: leaderboard below hero. Replace this div's contents
+       with the ad network tag (AdSense / Playwire / Venatus) at M2. -->
+  <div class="ad-slot" data-ad-slot="home-leaderboard">Ad slot — 728×90 leaderboard</div>
+
+  <section class="section" id="featured" data-browse-section>
+    <div class="section-head"><h2>Featured games</h2></div>
+    <div class="game-grid featured" id="featured-grid"></div>
+  </section>
+
+  <section class="section" data-browse-section>
+    <div class="section-head"><h2>Browse by category</h2></div>
+    <div class="category-grid" id="category-grid"></div>
+  </section>
+
+  <section class="section" data-browse-section>
+    <div class="section-head"><h2>Newest drops</h2></div>
+    <div class="game-grid" id="newest-grid"></div>
+  </section>
+
+  <!-- AD SLOT: in-feed / bottom leaderboard. -->
+  <div class="ad-slot" data-ad-slot="home-bottom">Ad slot — 970×90 leaderboard</div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <div class="logo" data-brand-name style="font-size:1.1rem;">YoGames.io</div>
+      <p data-brand-blurb></p>
+    </div>
+    <div>
+      <p>© <span data-year></span> <span>YoGames.io</span> · All games © their respective owners.</p>
+      <p><a href="index.html">Home</a> · <a href="privacy.html">Privacy</a> · <a href="sitemap.xml">Sitemap</a></p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

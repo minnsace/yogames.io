@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Category — YoGames.io</title>
+<meta name="description" content="Browse free browser games by category on YoGames.io.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<!-- defer: downloads in parallel with parsing, runs after the DOM is built.
+     app.js only acts on DOMContentLoaded, so this is safe. -->
+<script src="app.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="index.html" data-brand-name>YoGames.io</a>
+    <nav class="main-nav" data-category-nav></nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <p class="empty-state hidden" data-catalog-error>⚠ The game catalog failed to load. Please refresh.</p>
+
+  <section class="section">
+    <div class="section-head"><h2 id="category-title">Games</h2><a href="index.html">← All categories</a></div>
+    <div class="game-grid" id="category-grid-page"></div>
+    <p class="empty-state hidden" id="category-empty">No games in this category yet — check back after the next drop.</p>
+  </section>
+
+  <!-- AD SLOT: category page leaderboard. -->
+  <div class="ad-slot" data-ad-slot="category-leaderboard">Ad slot — 728×90 leaderboard</div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <div class="logo" data-brand-name style="font-size:1.1rem;">YoGames.io</div>
+      <p data-brand-blurb></p>
+    </div>
+    <div>
+      <p>© <span data-year></span> YoGames.io · All games © their respective owners.</p>
+      <p><a href="index.html">Home</a> · <a href="privacy.html">Privacy</a> · <a href="sitemap.xml">Sitemap</a></p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

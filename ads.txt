@@ -1,0 +1,11 @@
+# ads.txt — YoGames.io
+# STUB. This file must live at the domain root (https://yogames.io/ads.txt).
+# Paste the real authorized-seller lines here as each partner approves the site:
+#   - GameMonetize: their ads.txt lines are REQUIRED for domain approval
+#     (they reject subdomains; this root domain is fine). Paste theirs first.
+#   - GameDistribution: GD supplies its own ads.txt "Tags" during onboarding
+#     (Publisher Game License Agreement §2.3) — append, don't replace.
+#   - Google AdSense: add the google.com line from the AdSense account
+#     once the page-ads application is approved.
+# Keep every partner's lines in this one file. Lines starting with # are
+# comments per the IAB ads.txt spec and are ignored by crawlers.

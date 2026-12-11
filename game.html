@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Play — YoGames.io</title>
+<meta name="description" content="Play free browser games on YoGames.io. No downloads — click and play.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<!-- defer: downloads in parallel with parsing, runs after the DOM is built.
+     app.js only acts on DOMContentLoaded, so this is safe. -->
+<script src="app.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="index.html" data-brand-name>YoGames.io</a>
+    <nav class="main-nav" data-category-nav></nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <p class="empty-state hidden" data-catalog-error>⚠ The game catalog failed to load. Please refresh.</p>
+
+  <div class="empty-state hidden" id="game-missing">
+    <h2>Game not found</h2>
+    <p>That game isn't in the catalog. <a href="index.html" style="color:var(--primary);">Back to all games →</a></p>
+  </div>
+
+  <h1 class="game-title" id="game-title">Loading…</h1>
+  <p class="game-meta" id="game-meta"></p>
+
+  <!-- Embed player: the game's iframe is injected here by app.js
+       when the player clicks Play (keeps feed embeds from loading
+       before the user opts in). -->
+  <div class="player-shell" id="player-shell"></div>
+
+  <div class="fullscreen-row">
+    <button class="btn-ghost" id="fullscreen-btn">⛶ Fullscreen</button>
+  </div>
+
+  <!-- AD SLOT: below player — the highest-value slot on the site. -->
+  <div class="ad-slot" data-ad-slot="game-below-player">Ad slot — 728×90 leaderboard</div>
+
+  <p class="game-desc" id="game-desc"></p>
+
+  <section class="section">
+    <div class="section-head"><h2>Related games</h2></div>
+    <div class="game-grid" id="related-grid"></div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <div class="logo" data-brand-name style="font-size:1.1rem;">YoGames.io</div>
+      <p data-brand-blurb></p>
+    </div>
+    <div>
+      <p>© <span data-year></span> YoGames.io · All games © their respective owners.</p>
+      <p><a href="index.html">Home</a> · <a href="privacy.html">Privacy</a> · <a href="sitemap.xml">Sitemap</a></p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
